@@ -1,4 +1,4 @@
-# libre.sh
+# pyspark
 [![Backers on Open Collective](https://opencollective.com/libresh/backers/badge.svg)](#backers)
  [![Sponsors on Open Collective](https://opencollective.com/libresh/sponsors/badge.svg)](#sponsors) 
 
@@ -22,9 +22,9 @@ This ecosystem can be deployed on [Raspberries](https://kubecloud.io/setting-up-
 
 To install it, follow the video above and instructions in `INSTALL.md`.
 
-### What is libre.sh
+### What is pyspark
 
-libre.sh is a little framework to host Docker. It is simple and modular and respect the convention over configuration paradigm.
+pyspark is a little framework to host Docker. It is simple and modular and respect the convention over configuration paradigm.
 
 This is aimed at Hosters to manage a huge amount of different web application, and a quantity of domain names related with emails and so on.
 
@@ -52,11 +52,11 @@ It contains 2 [unit-files](https://github.com/indiehosters/LibrePaaS/tree/master
 
 You can use the following channels to request community support:
  - [mailinglist/forum](https://forum.indie.host/t/about-the-libre-sh-category/71)
- - [chat](https://riot.allmende.io/#/room/#libre.sh:matrix.allmende.io)
+ - [chat](https://riot.allmende.io/#/room/#pyspark:matrix.allmende.io)
 
-For paid support, just send an inquiry to support@libre.sh.
+For paid support, just send an inquiry to support@pyspark.
 
-All of this is hosted by libre.sh :)
+All of this is hosted by pyspark :)
 
 ## System modules
 
@@ -118,7 +118,7 @@ You can help us by:
 ## Contributors
 
 This project exists thanks to all the people who contribute. [[Contribute](CONTRIBUTING.md)].
-<a href="https://github.com/indiehosters/libre.sh/graphs/contributors"><img src="https://opencollective.com/libresh/contributors.svg?width=890&button=false" /></a>
+<a href="https://github.com/indiehosters/pyspark/graphs/contributors"><img src="https://opencollective.com/libresh/contributors.svg?width=890&button=false" /></a>
 
 
 ## Backers
